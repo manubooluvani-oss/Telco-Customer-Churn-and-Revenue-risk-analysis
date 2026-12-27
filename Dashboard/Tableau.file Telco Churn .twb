@@ -1,0 +1,2988 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='3ae667ec1a288f7d2b1d0a7b55c981c25fecb8ad27cfaf5ef54c784f6b0949d2' _.fcp.WorkbookFingerprinting.true...creator-author-id='3ae667ec1a288f7d2b1d0a7b55c981c25fecb8ad27cfaf5ef54c784f6b0949d2' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='3ae667ec1a288f7d2b1d0a7b55c981c25fecb8ad27cfaf5ef54c784f6b0949d2' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='3ae667ec1a288f7d2b1d0a7b55c981c25fecb8ad27cfaf5ef54c784f6b0949d2' original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint' inline='true' name='federated.1n446lf0dgb3r71ctrlim1j56v2f' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint' name='textscan.0s6vur1066x7rz1bqye2g1w68azd'>
+            <connection class='textclean' cleaning='yes' compat='no' csvFile='C:/Users/sekha/OneDrive/Desktop/Telco_Customer_Churn_and_Revenue_Risk_Analysis-main/telco-churn-analysis/.ipynb_checkpoints/WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv' dataRefreshTime='' directory='C:/Users/sekha/OneDrive/Desktop/Telco_Customer_Churn_and_Revenue_Risk_Analysis-main/telco-churn-analysis/.ipynb_checkpoints' filename='C:/Users/sekha/AppData/Local/Temp/TableauTemp/18gu3j40aanakj17h56bi06sh8xz/WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv.xlsx' interpretationMode='8' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0s6vur1066x7rz1bqye2g1w68azd' name='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv' table='[WA_Fn-UseC_-Telco-Custome#csv$]' type='table'>
+          <columns character-set='UTF-8' gridOrigin='A1:U7044:no:A1:U7044:1' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='customerID' ordinal='0' />
+            <column datatype='string' name='gender' ordinal='1' />
+            <column datatype='integer' name='SeniorCitizen' ordinal='2' />
+            <column datatype='string' name='Partner' ordinal='3' />
+            <column datatype='string' name='Dependents' ordinal='4' />
+            <column datatype='integer' name='tenure' ordinal='5' />
+            <column datatype='string' name='PhoneService' ordinal='6' />
+            <column datatype='string' name='MultipleLines' ordinal='7' />
+            <column datatype='string' name='InternetService' ordinal='8' />
+            <column datatype='string' name='OnlineSecurity' ordinal='9' />
+            <column datatype='string' name='OnlineBackup' ordinal='10' />
+            <column datatype='string' name='DeviceProtection' ordinal='11' />
+            <column datatype='string' name='TechSupport' ordinal='12' />
+            <column datatype='string' name='StreamingTV' ordinal='13' />
+            <column datatype='string' name='StreamingMovies' ordinal='14' />
+            <column datatype='string' name='Contract' ordinal='15' />
+            <column datatype='string' name='PaperlessBilling' ordinal='16' />
+            <column datatype='string' name='PaymentMethod' ordinal='17' />
+            <column datatype='real' name='MonthlyCharges' ordinal='18' />
+            <column datatype='real' name='TotalCharges' ordinal='19' />
+            <column datatype='string' name='Churn' ordinal='20' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:U7044:no:A1:U7044:1&quot;</attribute>
+              <attribute datatype='integer' name='lost'>0</attribute>
+              <attribute datatype='integer' name='outcome'>1</attribute>
+              <attribute datatype='integer' name='processed'>28161</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>customerID</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[customerID]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>customerID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gender</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[gender]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>gender</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SeniorCitizen</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[SeniorCitizen]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>SeniorCitizen</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Partner</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Partner]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>Partner</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Dependents</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Dependents]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>Dependents</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tenure</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[tenure]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>tenure</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PhoneService</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[PhoneService]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>PhoneService</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MultipleLines</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[MultipleLines]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>MultipleLines</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>InternetService</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[InternetService]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>InternetService</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OnlineSecurity</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[OnlineSecurity]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>OnlineSecurity</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>OnlineBackup</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[OnlineBackup]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>OnlineBackup</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DeviceProtection</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[DeviceProtection]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>DeviceProtection</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TechSupport</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[TechSupport]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>TechSupport</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>StreamingTV</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[StreamingTV]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>StreamingTV</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>StreamingMovies</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[StreamingMovies]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>StreamingMovies</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Contract</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Contract]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>Contract</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PaperlessBilling</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[PaperlessBilling]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>PaperlessBilling</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PaymentMethod</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[PaymentMethod]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>PaymentMethod</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MonthlyCharges</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[MonthlyCharges]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>MonthlyCharges</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>TotalCharges</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[TotalCharges]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>TotalCharges</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Churn</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Churn]</local-name>
+            <parent-name>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv]</parent-name>
+            <remote-alias>Churn</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Churn Rate' datatype='real' name='[Calculation_1274894829244419]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(&#13;&#10;    IF [Churn] = &quot;Yes&quot;&#13;&#10;    THEN 1&#13;&#10;    ELSE 0&#13;&#10;    END&#13;&#10;)&#13;&#10;/&#13;&#10;COUNT([Churn])' />
+      </column>
+      <column caption='Total Churned Monthly Charges' datatype='real' name='[Calculation_2359289775407108]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(&#13;&#10;    IF [Churn] = &quot;Yes&quot;&#13;&#10;    THEN [MonthlyCharges]&#13;&#10;    END&#13;&#10;)' />
+      </column>
+      <column caption='Fiber Optic Churned Charges' datatype='real' name='[Calculation_2359289775656965]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(&#13;&#10;    IF [Churn] = &quot;Yes&quot;&#13;&#10;    AND [InternetService] = &quot;Fiber optic&quot;&#13;&#10;    THEN [MonthlyCharges]&#13;&#10;    END&#13;&#10;)' />
+      </column>
+      <column caption='Churned Charges by Internet Service' datatype='real' name='[Calculation_2359289784533001]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='SUM(&#13;&#10;    IF [Churn] = &quot;Yes&quot;&#13;&#10;    THEN [MonthlyCharges]&#13;&#10;    END&#13;&#10;)&#13;&#10;/&#13;&#10;SUM(&#13;&#10;    { FIXED :&#13;&#10;        SUM(&#13;&#10;            IF [Churn] = &quot;Yes&quot;&#13;&#10;            THEN [MonthlyCharges]&#13;&#10;            END&#13;&#10;        )&#13;&#10;    }&#13;&#10;)' />
+      </column>
+      <column caption='Total Churned Charges FIXED' datatype='real' name='[Calculation_2359289803448330]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='{ FIXED :&#13;&#10;    SUM(&#13;&#10;        IF [Churn] = &quot;Yes&quot;&#13;&#10;        THEN [MonthlyCharges]&#13;&#10;        END&#13;&#10;    )&#13;&#10;}' />
+      </column>
+      <column caption='Fiber Optic Resume Label' datatype='string' name='[Calculation_2359289822519307]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [InternetService] = &quot;Fiber optic&quot; THEN&#13;&#10;&quot;82.15% ($114K of $139K)&quot;&#13;&#10;ELSEIF [InternetService] = &quot;DSL&quot; THEN&#13;&#10;&quot;16.19% ($22.5K)&quot;&#13;&#10;ELSE&#13;&#10;&quot;1.65%&quot;&#13;&#10;END' />
+      </column>
+      <column datatype='string' name='[Contract]' role='dimension' type='nominal' />
+      <column caption='Device Protection' datatype='string' name='[DeviceProtection]' role='dimension' type='nominal' />
+      <column caption='Internet Service' datatype='string' name='[InternetService]' role='dimension' type='nominal' />
+      <column aggregation='None' caption='Monthly Charges (bin)' datatype='integer' name='[Monthly Charges (bin)]' role='dimension' type='ordinal'>
+        <calculation class='bin' decimals='1' formula='[MonthlyCharges]' peg='0' size='10' />
+      </column>
+      <column caption='Monthly Charges' datatype='real' name='[MonthlyCharges]' role='measure' type='quantitative' />
+      <column caption='Multiple Lines' datatype='string' name='[MultipleLines]' role='dimension' type='nominal' />
+      <column caption='Online Backup' datatype='string' name='[OnlineBackup]' role='dimension' type='nominal' />
+      <column caption='Online Security' datatype='string' name='[OnlineSecurity]' role='dimension' type='nominal' />
+      <column caption='Paperless Billing' datatype='string' name='[PaperlessBilling]' role='dimension' type='nominal' />
+      <column caption='Payment Method' datatype='string' name='[PaymentMethod]' role='dimension' type='nominal' />
+      <column caption='Phone Service' datatype='string' name='[PhoneService]' role='dimension' type='nominal' />
+      <column caption='Senior Citizen' datatype='integer' name='[SeniorCitizen]' role='measure' type='quantitative' />
+      <column caption='Streaming Movies' datatype='string' name='[StreamingMovies]' role='dimension' type='nominal' />
+      <column caption='Streaming TV' datatype='string' name='[StreamingTV]' role='dimension' type='nominal' />
+      <column caption='Tech Support' datatype='string' name='[TechSupport]' role='dimension' type='nominal' />
+      <column caption='Total Charges' datatype='real' name='[TotalCharges]' role='measure' type='quantitative' />
+      <column caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv' datatype='table' name='[__tableau_internal_object_id__].[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]' role='measure' type='quantitative' />
+      <column caption='Gender' datatype='string' name='[gender]' role='dimension' type='nominal' />
+      <column-instance column='[Contract]' derivation='None' name='[none:Contract:nk]' pivot='key' type='nominal' />
+      <column-instance column='[InternetService]' derivation='None' name='[none:InternetService:nk]' pivot='key' type='nominal' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/sekha/AppData/Local/Temp/TableauTemp/#TableauTemp_09kqzwi10hakin1fi8hrv1fmzsng.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/21/2026 03:56:24 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>customerID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[customerID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>customerID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>7043</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>gender</remote-alias>
+              <ordinal>1</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>SeniorCitizen</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[SeniorCitizen]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SeniorCitizen</remote-alias>
+              <ordinal>2</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Partner</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Partner]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Partner</remote-alias>
+              <ordinal>3</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Dependents</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Dependents]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Dependents</remote-alias>
+              <ordinal>4</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>tenure</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[tenure]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>tenure</remote-alias>
+              <ordinal>5</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>73</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>PhoneService</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[PhoneService]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>PhoneService</remote-alias>
+              <ordinal>6</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>MultipleLines</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[MultipleLines]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MultipleLines</remote-alias>
+              <ordinal>7</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>InternetService</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[InternetService]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>InternetService</remote-alias>
+              <ordinal>8</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>OnlineSecurity</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[OnlineSecurity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>OnlineSecurity</remote-alias>
+              <ordinal>9</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>OnlineBackup</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[OnlineBackup]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>OnlineBackup</remote-alias>
+              <ordinal>10</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>DeviceProtection</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[DeviceProtection]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>DeviceProtection</remote-alias>
+              <ordinal>11</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TechSupport</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[TechSupport]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TechSupport</remote-alias>
+              <ordinal>12</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>StreamingTV</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[StreamingTV]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>StreamingTV</remote-alias>
+              <ordinal>13</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>StreamingMovies</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[StreamingMovies]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>StreamingMovies</remote-alias>
+              <ordinal>14</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Contract</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Contract]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Contract</remote-alias>
+              <ordinal>15</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>PaperlessBilling</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[PaperlessBilling]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>PaperlessBilling</remote-alias>
+              <ordinal>16</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>PaymentMethod</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[PaymentMethod]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>PaymentMethod</remote-alias>
+              <ordinal>17</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>MonthlyCharges</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[MonthlyCharges]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MonthlyCharges</remote-alias>
+              <ordinal>18</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1383</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>TotalCharges</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[TotalCharges]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>TotalCharges</remote-alias>
+              <ordinal>19</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4976</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Churn</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Churn]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Churn</remote-alias>
+              <ordinal>20</ordinal>
+              <family>WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Contract:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Month-to-month&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Two year&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;One year&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:InternetService:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;DSL&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;No&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Fiber optic&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv' id='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv_81C455514C0D481DA93EEF801BEE971C'>
+            <properties context=''>
+              <relation connection='textscan.0s6vur1066x7rz1bqye2g1w68azd' name='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint.csv' table='[WA_Fn-UseC_-Telco-Custome#csv$]' type='table'>
+                <columns character-set='UTF-8' gridOrigin='A1:U7044:no:A1:U7044:1' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='customerID' ordinal='0' />
+                  <column datatype='string' name='gender' ordinal='1' />
+                  <column datatype='integer' name='SeniorCitizen' ordinal='2' />
+                  <column datatype='string' name='Partner' ordinal='3' />
+                  <column datatype='string' name='Dependents' ordinal='4' />
+                  <column datatype='integer' name='tenure' ordinal='5' />
+                  <column datatype='string' name='PhoneService' ordinal='6' />
+                  <column datatype='string' name='MultipleLines' ordinal='7' />
+                  <column datatype='string' name='InternetService' ordinal='8' />
+                  <column datatype='string' name='OnlineSecurity' ordinal='9' />
+                  <column datatype='string' name='OnlineBackup' ordinal='10' />
+                  <column datatype='string' name='DeviceProtection' ordinal='11' />
+                  <column datatype='string' name='TechSupport' ordinal='12' />
+                  <column datatype='string' name='StreamingTV' ordinal='13' />
+                  <column datatype='string' name='StreamingMovies' ordinal='14' />
+                  <column datatype='string' name='Contract' ordinal='15' />
+                  <column datatype='string' name='PaperlessBilling' ordinal='16' />
+                  <column datatype='string' name='PaymentMethod' ordinal='17' />
+                  <column datatype='real' name='MonthlyCharges' ordinal='18' />
+                  <column datatype='real' name='TotalCharges' ordinal='19' />
+                  <column datatype='string' name='Churn' ordinal='20' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Courier New'>Total Customers</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint' name='federated.1n446lf0dgb3r71ctrlim1j56v2f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1n446lf0dgb3r71ctrlim1j56v2f'>
+            <column-instance column='[customerID]' derivation='CountD' name='[ctd:customerID:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[customerID]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[ctd:customerID:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='20'>&lt;</run>
+                <run fontsize='20'>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[ctd:customerID:qk]</run>
+                <run fontsize='20'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.9010497331619263' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{AB02A595-7F4B-40E5-AD2B-62879AC035A7}' />
+    </worksheet>
+    <worksheet name='Sheet 10'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Courier New'>Churn by Payment Method</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint' name='federated.1n446lf0dgb3r71ctrlim1j56v2f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1n446lf0dgb3r71ctrlim1j56v2f'>
+            <column datatype='string' name='[Churn]' role='dimension' type='nominal' />
+            <column caption='Payment Method' datatype='string' name='[PaymentMethod]' role='dimension' type='nominal' />
+            <column-instance column='[customerID]' derivation='CountD' name='[ctd:customerID:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[customerID]' role='dimension' type='nominal' />
+            <column-instance column='[Churn]' derivation='None' name='[none:Churn:nk]' pivot='key' type='nominal' />
+            <column-instance column='[PaymentMethod]' derivation='None' name='[none:PaymentMethod:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]'>
+            <groupfilter function='member' level='[none:Churn:nk]' member='&quot;Yes&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:PaymentMethod:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#d37295' />
+                <format attr='has-stroke' value='true' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:PaymentMethod:nk]</rows>
+        <cols>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[ctd:customerID:qk]</cols>
+      </table>
+      <simple-id uuid='{C130FFC0-61F6-403C-87D4-17A552399DCE}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Courier New'>Churned Customers</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint' name='federated.1n446lf0dgb3r71ctrlim1j56v2f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1n446lf0dgb3r71ctrlim1j56v2f'>
+            <column datatype='string' name='[Churn]' role='dimension' type='nominal' />
+            <column-instance column='[customerID]' derivation='CountD' name='[ctd:customerID:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[customerID]' role='dimension' type='nominal' />
+            <column-instance column='[Churn]' derivation='None' name='[none:Churn:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]'>
+            <groupfilter function='member' level='[none:Churn:nk]' member='&quot;Yes&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[ctd:customerID:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='20'>&lt;</run>
+                <run fontsize='20'>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[ctd:customerID:qk]</run>
+                <run fontsize='20'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='size' value='1.9670165777206421' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{A2D5B3AC-B7DA-4BE2-9E66-737C50C68405}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Courier New'>Churn Rate</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint' name='federated.1n446lf0dgb3r71ctrlim1j56v2f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1n446lf0dgb3r71ctrlim1j56v2f'>
+            <column caption='Churn Rate' datatype='real' name='[Calculation_1274894829244419]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='SUM(&#13;&#10;    IF [Churn] = &quot;Yes&quot;&#13;&#10;    THEN 1&#13;&#10;    ELSE 0&#13;&#10;    END&#13;&#10;)&#13;&#10;/&#13;&#10;COUNT([Churn])' />
+            </column>
+            <column datatype='string' name='[Churn]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1274894829244419]' derivation='User' name='[usr:Calculation_1274894829244419:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[usr:Calculation_1274894829244419:qk]' value='p0.00%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[usr:Calculation_1274894829244419:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='20'>&lt;</run>
+                <run fontsize='20'>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[usr:Calculation_1274894829244419:qk]</run>
+                <run fontsize='20'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='1.9230387210845947' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C5EDF30F-462E-494F-9011-FA8FE99DF343}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Courier New'>Total Revenue</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint' name='federated.1n446lf0dgb3r71ctrlim1j56v2f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1n446lf0dgb3r71ctrlim1j56v2f'>
+            <column caption='Total Charges' datatype='real' name='[TotalCharges]' role='measure' type='quantitative' />
+            <column-instance column='[TotalCharges]' derivation='Sum' name='[sum:TotalCharges:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[sum:TotalCharges:qk]' value='n#,##0.00;-#,##0.00' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[sum:TotalCharges:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontsize='18'>&lt;</run>
+                <run fontsize='18'>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[sum:TotalCharges:qk]</run>
+                <run fontsize='18'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{B17D08E3-33A9-49A1-8335-F65C23C129B3}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Courier New'>Churn by Gender</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint' name='federated.1n446lf0dgb3r71ctrlim1j56v2f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1n446lf0dgb3r71ctrlim1j56v2f'>
+            <column datatype='string' name='[Churn]' role='dimension' type='nominal' />
+            <column-instance column='[customerID]' derivation='CountD' name='[ctd:customerID:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[customerID]' role='dimension' type='nominal' />
+            <column caption='Gender' datatype='string' name='[gender]' role='dimension' type='nominal' />
+            <column-instance column='[Churn]' derivation='None' name='[none:Churn:nk]' pivot='key' type='nominal' />
+            <column-instance column='[gender]' derivation='None' name='[none:gender:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]'>
+            <groupfilter function='member' level='[none:Churn:nk]' member='&quot;Yes&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:gender:nk]' />
+              <wedge-size column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[ctd:customerID:qk]' />
+              <text column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[ctd:customerID:qk]' />
+              <text column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:gender:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='false' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{30777072-AF7B-428D-844B-1932F282C365}' />
+    </worksheet>
+    <worksheet name='Sheet 6'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Courier New'>Churn by Contract</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint' name='federated.1n446lf0dgb3r71ctrlim1j56v2f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1n446lf0dgb3r71ctrlim1j56v2f'>
+            <column datatype='string' name='[Churn]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Contract]' role='dimension' type='nominal' />
+            <column datatype='string' name='[customerID]' role='dimension' type='nominal' />
+            <column-instance column='[Churn]' derivation='None' name='[none:Churn:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Contract]' derivation='None' name='[none:Contract:nk]' pivot='key' type='nominal' />
+            <column-instance column='[customerID]' derivation='CountD' name='[pcto:ctd:customerID:qk:3]' pivot='key' type='quantitative'>
+              <table-calc ordering-field='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[Contract]' ordering-type='Field' type='PctTotal' />
+            </column-instance>
+            <column-instance column='[customerID]' derivation='CountD' name='[pcto:ctd:customerID:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Columns' type='PctTotal' />
+            </column-instance>
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]'>
+            <groupfilter function='member' level='[none:Churn:nk]' member='&quot;Yes&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[pcto:ctd:customerID:qk:3]' value='p0.00%' />
+            <format attr='text-format' field='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[pcto:ctd:customerID:qk]' value='p0.00%' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Contract:nk]' />
+              <text column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[pcto:ctd:customerID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Contract:nk]</rows>
+        <cols>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[pcto:ctd:customerID:qk:3]</cols>
+      </table>
+      <simple-id uuid='{4B7447D5-E36C-48FA-BD0E-CC45823DDF12}' />
+    </worksheet>
+    <worksheet name='Sheet 7'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Courier New'>Churned Monthly Charges by Internet Service </run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint' name='federated.1n446lf0dgb3r71ctrlim1j56v2f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1n446lf0dgb3r71ctrlim1j56v2f'>
+            <column caption='Fiber Optic Resume Label' datatype='string' name='[Calculation_2359289822519307]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [InternetService] = &quot;Fiber optic&quot; THEN&#13;&#10;&quot;82.15% ($114K of $139K)&quot;&#13;&#10;ELSEIF [InternetService] = &quot;DSL&quot; THEN&#13;&#10;&quot;16.19% ($22.5K)&quot;&#13;&#10;ELSE&#13;&#10;&quot;1.65%&quot;&#13;&#10;END' />
+            </column>
+            <column datatype='string' name='[Churn]' role='dimension' type='nominal' />
+            <column caption='Internet Service' datatype='string' name='[InternetService]' role='dimension' type='nominal' />
+            <column caption='Monthly Charges' datatype='real' name='[MonthlyCharges]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_2359289822519307]' derivation='None' name='[none:Calculation_2359289822519307:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Churn]' derivation='None' name='[none:Churn:nk]' pivot='key' type='nominal' />
+            <column-instance column='[InternetService]' derivation='None' name='[none:InternetService:nk]' pivot='key' type='nominal' />
+            <column-instance column='[MonthlyCharges]' derivation='Sum' name='[sum:MonthlyCharges:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]'>
+            <groupfilter function='member' level='[none:Churn:nk]' member='&quot;Yes&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[sum:MonthlyCharges:qk]' value='c&quot;$&quot;#,##0' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:InternetService:nk]' value='100' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:InternetService:nk]' />
+              <text column='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Calculation_2359289822519307:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.1864088773727417' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:InternetService:nk]</rows>
+        <cols>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[sum:MonthlyCharges:qk]</cols>
+      </table>
+      <simple-id uuid='{5C163198-740C-4BAF-94E7-C6056978DD5B}' />
+    </worksheet>
+    <worksheet name='Sheet 8'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Courier New'>Churn by Tenure</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint' name='federated.1n446lf0dgb3r71ctrlim1j56v2f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1n446lf0dgb3r71ctrlim1j56v2f'>
+            <column datatype='string' name='[Churn]' role='dimension' type='nominal' />
+            <column-instance column='[tenure]' derivation='Median' name='[med:tenure:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Churn]' derivation='None' name='[none:Churn:nk]' pivot='key' type='nominal' />
+            <column datatype='integer' name='[tenure]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[med:tenure:qk]</rows>
+        <cols>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]</cols>
+      </table>
+      <simple-id uuid='{22879E26-166B-4EE6-949A-511F768B2F5A}' />
+    </worksheet>
+    <worksheet name='Sheet 9'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#4e79a7' fontname='Courier New'>Monthly Charges Analysis</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='WA_Fn-UseC_-Telco-Customer-Churn-checkpoint' name='federated.1n446lf0dgb3r71ctrlim1j56v2f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1n446lf0dgb3r71ctrlim1j56v2f'>
+            <column aggregation='None' caption='Monthly Charges (bin)' datatype='integer' name='[Monthly Charges (bin)]' role='dimension' type='ordinal'>
+              <calculation class='bin' decimals='1' formula='[MonthlyCharges]' peg='0' size='10' />
+            </column>
+            <column caption='Monthly Charges' datatype='real' name='[MonthlyCharges]' role='measure' type='quantitative' />
+            <column-instance column='[customerID]' derivation='CountD' name='[ctd:customerID:qk]' pivot='key' type='quantitative' />
+            <column datatype='string' name='[customerID]' role='dimension' type='nominal' />
+            <column-instance column='[Monthly Charges (bin)]' derivation='None' name='[none:Monthly Charges (bin):ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[ctd:customerID:qk]</rows>
+        <cols>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Monthly Charges (bin):ok]</cols>
+        <show-full-range>
+          <column>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[Monthly Charges (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{324A436D-6B67-4B71-8FC8-E029CFD2A47E}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>TELCO CUSTOMER CHURN ANALYSIS</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98120' id='19' param='horz' type-v2='layout-flow' w='99034' x='483' y='940'>
+            <zone h='98120' id='5' param='vert' type-v2='layout-flow' w='92818' x='483' y='940'>
+              <zone h='5170' id='7' type-v2='title' w='92818' x='483' y='940'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='92950' id='6' type-v2='layout-basic' w='92818' x='483' y='6110'>
+                <zone h='23231' id='8' name='Sheet 1' w='15872' x='483' y='6110'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='43831' id='9' name='Sheet 7' w='27267' x='66034' y='6110'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='49119' id='10' name='Sheet 8' w='23194' x='483' y='49941'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='49119' id='11' name='Sheet 9' w='46418' x='46883' y='49941'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='49119' id='12' name='Sheet 10' w='23206' x='23677' y='49941'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='43831' id='13' name='Sheet 6' w='19433' x='30537' y='6110'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='20600' id='14' name='Sheet 2' w='16536' x='483' y='29341'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='23231' id='15' name='Sheet 4' w='14182' x='16355' y='6110'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='20600' id='16' name='Sheet 3' w='13518' x='17019' y='29341'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='43831' id='17' name='Sheet 5' w='16064' x='49970' y='6110'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+            <zone fixed-size='103' h='98120' id='18' is-fixed='true' param='vert' type-v2='layout-flow' w='6216' x='93301' y='940'>
+              <zone h='8461' id='20' name='Sheet 5' pane-specification-id='0' param='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:gender:nk]' type-v2='color' w='6216' x='93301' y='940'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true' fontcolor='#000000' fontname='Benton Sans Book'>TELCO CUSTOMER CHURN ANALYSIS</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='2600' minheight='2600' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='36' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98120' id='35' param='vert' type-v2='layout-flow' w='99034' x='483' y='940'>
+                <zone h='5170' id='7' type-v2='title' w='92818' x='483' y='940'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='178' h='23231' id='8' is-fixed='true' name='Sheet 1' w='15872' x='483' y='6110'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='178' h='23231' id='15' is-fixed='true' name='Sheet 4' w='14182' x='16355' y='6110'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43831' id='13' is-fixed='true' name='Sheet 6' w='19433' x='30537' y='6110'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43831' id='17' is-fixed='true' name='Sheet 5' w='16064' x='49970' y='6110'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8461' id='20' name='Sheet 5' pane-specification-id='0' param='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:gender:nk]' type-v2='color' w='6216' x='93301' y='940'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='43831' id='9' is-fixed='true' name='Sheet 7' w='27267' x='66034' y='6110'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='157' h='20600' id='14' is-fixed='true' name='Sheet 2' w='16536' x='483' y='29341'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='157' h='20600' id='16' is-fixed='true' name='Sheet 3' w='13518' x='17019' y='29341'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49119' id='10' is-fixed='true' name='Sheet 8' w='23194' x='483' y='49941'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49119' id='12' is-fixed='true' name='Sheet 10' w='23206' x='23677' y='49941'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='49119' id='11' is-fixed='true' name='Sheet 9' w='46418' x='46883' y='49941'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{856888CC-3933-45C0-8233-E289F206211F}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2C7CE9C2-0671-4BF8-94FC-588CBEE0DC5E}' />
+    </window>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{336BED7B-DF4D-4A14-9B6F-970DB6E015F6}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5C3985A8-AF48-4E91-B706-68965A86E409}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B21AC1B2-1566-457A-BE24-235CF2EA4D18}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:gender:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{E8257FB9-E1A5-4EC6-8EA8-2AF665B3A828}' />
+    </window>
+    <window class='worksheet' name='Sheet 6'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Contract:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]</field>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Contract:nk]</field>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:customerID:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{C766DB57-5C61-4C55-BC1B-C08557F6B151}' />
+    </window>
+    <window class='worksheet' name='Sheet 7'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:InternetService:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Calculation_2359289822519307:nk]</field>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]</field>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:InternetService:nk]</field>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:customerID:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{FF0B2F3F-013A-4C1A-9184-87EC3A9651D9}' />
+    </window>
+    <window class='worksheet' name='Sheet 8'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]</field>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:customerID:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{E477B947-1F4F-409F-80AF-A5BF0BA96BD2}' />
+    </window>
+    <window class='worksheet' name='Sheet 9'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Monthly Charges (bin):ok]</field>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:customerID:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{2DE194C6-F0DE-4F2E-8C74-B7B56FECA922}' />
+    </window>
+    <window class='worksheet' name='Sheet 10'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:PaymentMethod:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:Churn:nk]</field>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:PaymentMethod:nk]</field>
+            <field>[federated.1n446lf0dgb3r71ctrlim1j56v2f].[none:customerID:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{0A9A59FF-B033-4146-BFF3-D6F52E671548}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Sheet 1'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 10'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 2'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 3'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 4'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 5'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 6'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 7'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 8'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 9'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='11' />
+      <simple-id uuid='{6EEE5939-9FDD-4910-B1ED-354F585AB1E8}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='50' name='Sheet 1' width='104'>
+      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
+      3/HGAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 10' width='192'>
+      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
+      nwRAaO3fAUNEhNF6u/ZgAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='50' name='Sheet 2' width='104'>
+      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
+      QmCC
+    </thumbnail>
+    <thumbnail height='50' name='Sheet 3' width='144'>
+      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
+    </thumbnail>
+    <thumbnail height='46' name='Sheet 4' width='192'>
+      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
+      SyAJCUv4L9dhV353Q61FAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 5' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 6' width='192'>
+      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
+      NTfbNTx6mwAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 7' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAANdElEQVR4nO3d6ZMbd17H8XcfOue+JI3m8pGsN8munTHJxqkE2A3FgyVFQfGMKh5RPOMv
+      4K/gIUsVBTygeEBRQAGLi4Jid2uzyW4O28nGcRzbM7bn1MxoRvfZ3T8eOHacJbE9E000zO/z
+      emRrWl+1VHqPWqNutWOMMYhYyu33Coj0kwIQqykAsZoCEKspALGaAhCr9SWAKIo0UzOPxMy+
+      BHAYHz0cxQdXM4/+TG0CidUUgFhNAYjVFIBYTQGI1RSAWE0BiNUUgFhNAYjV/H7caKXRphv0
+      9tPgMAzxPO/QZ6YSMYbS8Z7ejvRPXwL424tX+PGVu/246a/s9149wx//zmK/V0N6RJtAYjUF
+      IFZTAGI1BSBWUwBiNQUgVlMAYjUFIFZTAGI1BSBWUwBiNQUgVlMAYjUFcEDGRBhjMMbQ7XYf
+      fNnX/ctMFBEEAcYYwjB8cDlA1G1QLNcpl8sPLXtvmSDoEt1f7qEZ95crFot9u8/HUe93hw5q
+      fHh9nXgyTmYkRWG3zGQ2R9jqkMlO9vzm+sEEHX7yw79j7IU/xNm8TLXrc/78C6TiIW9c/HcG
+      F17EVG9RKtcYHh5jdbvC2bOnSAzmyI6m+ODyB2Rnc/zLf/2M7333NYJagbXVFbJPnaO8vUEH
+      j9+88ALv/OynDExkyU3EKNYSbG1tkTZ1Ut95lbTv9PthOBZ6/woQdUiPZBmLdylUWkTGIZ1M
+      UK/Xe35T/eL4cRbPPkdkYPn6HdywyVaxAvicPX8WNwJDhGO6bFZqDAwkufnJTW5c/ZCOgUbQ
+      ZXJ8goQTUm00yGUzRP4IpxbyxMImM/k5AIbHRtjZXKNaq/NP//ivnD1/jtn8KCublf4+AMfI
+      oRwQ0+m0KbVaZOZmiNNm+fYdYrh0ul3isdhh3OTXKuw2ufL+R6ynPZ4+MUMnglZli1U35NaV
+      91ktD/Hdl0/TbC2x+O3v0NhcphsNcmelSDcCY6DbaRM5LoWtAtff/Zjp089y7ec/YbkcsTgX
+      sba+godDFHRodg2//we/y6W33+PkuEMqn+z3Q3BsOD0/SV4UsLK6zshEhoQbsFEokpuZobJT
+      wEkMMDU+yp//w5vH54gwYwij6P8cOmmiiMiA591/kTVEkSGKInbWbhIOzuJ1a+RyuS+9LWPu
+      Lf9gtom4dOUDFhef5+ENoCAI8P3e/i6zZWbvXwFcn7n5+Qf/PXFiEIDk9EzPb+pIcJwvPBbZ
+      cV0+f6mD6zpEUURu/gwGcJzBx4z+1dkOi8+fQ1v/vdOXY4Kt5zgHexIf9HrypfRnULGaAhCr
+      KQCxmgIQqykAsZoCEKspALGaAhCrKQCxmgIQqykAsZoCEKv1ZWe411/+Bi8/N//4BfchjEI8
+      t8dniPmCmdMTj96DU/5/6f3xAE/gME5ndBT3NdfMoz9Tm0BiNQUgVlMAYjUFIFZTAGI1BSBW
+      UwBiNQUgVlMAYjUFIFZTAGI1BSBWUwBiNQUgVlMAYjUFIFZTAGI1BSBWUwBiNQUgVlMAYrW+
+      fCtE860fYO6+2dOZxhgcp7dn0NLM4z+zL98LFJXuEK1f6sdNi3yONoHEagpArKYAxGoKQKym
+      AMRqCkCspgDEagpArKYAxGoKQKymAMRqCkCspgDEao8MoFuvcOPWEnvlKqVSmc1CYV/DK9UK
+      EFAqVb/KOoocmkfuDh20GsQHRxhMJ1nbLFDa3qCwuc3ExBCVcpXRqQnWb2/y3OI5dlaXqNYb
+      jA2Pst1okoon2N3a4MyzZ6jsNSlsrDA6NU12cuzrum8ij/XY4wEa9RrtwRSNRhPX9fFdw26x
+      SKVaw0ulmFk4TSrm0mq1SSbj1CtlnMQAQWAYGRnGcSNq1RqRB36PT40q8lU98oiw+z9ygMgY
+      ojDEOC6+59DpdInFYjiOg+M4RFFINwgJyttUE+NkhpKYKMTg4H76cxwX3/OoX/wzoo//7eu6
+      jyJf6pGvAA8fauY6Dq772VuGRCLxuWVd1yMR90hMzTBw/0LPf+jner8tR4+elWI1BSBWUwBi
+      NQUgVlMAYjUFIFZTAGI1BSBWUwBiNQUgVlMAYjUFIFZTAGK1vpwgo3P751C529OZURT1fI9T
+      zTz+M/sSQBiGeD0+OCYIAny/t+f70MzjP1ObQGI1BSBWUwBiNQUgVlMAYjUFIFZTAGI1BSBW
+      UwBiNQUgVlMAYjUFIFZTAGI1BSBWUwBiNQUgVlMAYjUFIFZTAGI1BSBWUwBitd4eov+Edv/6
+      b2i9+daD/zvxOLN/+Rf9WBWxXF8CMJ0Optn87IIw7MdqiGgTSOymAMRqCkCspgDEagpArKYA
+      xGoKQKymAMRqCkCspgDEagpArKYAxGoKQKx2aHuDdpplCntdhtMu6cFRYv7jW1u5dY0P72zz
+      /dd+A0zAGz/6MYO5BVJhmXqYIDOU4MqNNV5cfIrQHyU/MXRYqy+WOLRXgE67yd07K+zsFtkr
+      Fvjo2jXWt3YfeZ2508+QikUAdPdWuLnboVar0m1HNGtlGvUmrgNXr33M3aUlwq/9/JZy3Bzq
+      JtCpk3MsLa+yt1PixNNPUyvtPXL53Z0Chc0CtUqJcpQiPzFKo1ZmKj/N1FCMemqSM3NjDKQG
+      6NT2qOswAvmKDm0TKJEexkvGefbMU4yPj7Nx5zbZ/Owjr+N5Hq+8/AquHyOdGOSl52METoyU
+      F9FlgdPTWbrtCU54DnuVBsN9OZxHjpNDewrF4mliwMzsHACnTj/12OuMjE0yMvbQBYmJB/9M
+      f7q57yWTAExOJHq1qmIx/RVIrKYAxGoKQKymAMRqCkCspgDEagpArKYAxGoKQKymAMRqCkCs
+      pgDEagpArNaXHYrTL7xAIpv97ALP68dqiOAYY77246rCMMTr8ZM+CAJ8v7c9a+bxn6lNILGa
+      AhCrKQCxmgIQqykAsZoCEKspALGaAhCrKQCxWl92hTDGEEWRZmpm32f27csFHcfp+TzN1Mz9
+      6ksAruv2/IHQTM08iL7sDCdyVPTnPUAY8Mkn10kMjjOYjjEY96ibBBPD6SeeEQUdfvnBNZ47
+      f46N2zeptiE/NU5qeIDdnQrTual9r1fYrnPz9irJgRG8sE65GTGXnSQ+kGa3WCY/ndn3zKBV
+      Z3llnXhqCD9qsFcPWMhn8JMp9nZL5Kezjx/yBcrFDXZqkHJb7FY7LMzm8GIJSqXygWYaE3Hj
+      448Zy+QJmiV2K20W5nI4XoJyqcR0Pse+f8+aiJufXCc9msENahTLTRbm8xjiVCt7TOen9z0z
+      6LRY39yi3uoyPhhjp9RgYSFPFMWoVfeYzuf3NbMvfwVq1XcZGJ8jbNcpbKzw0dIaY0NP/uQH
+      wHFJxmNEQDsw5AYMa4VdLl/+kKHR0QOtlxtPM5fP0Gg2aHUjZoZgZWuPy5c/OPBMP5Em4Tu0
+      2i2anZD5YYeV7RKXL73P4Oe+CvvJRWGXrd0K3UadRjvgxFiM1e09Ll+6Qnr4YOtJUKVUCzA4
+      1FtdTkwm78187zKp4dH9P/mB1t4KhZohMhG1ZoeTmUHWtotcee89EkMHm+nHk+QzY/h+nGqj
+      zancCOvbO1x55z3ig/uf2ZcAXNej22kTBAHJ9BCDMWh293e2C9fz8b17qx8EIc12SMz3yWVG
+      qVYbB1qvbqPE0nqJbz518sHMeMwnlxmnUq0faGYQBMzMn6DdqBEEIY12SNz3yWXHqVRqB5pZ
+      LxUxnkexVPl0ZnDvvmcnqVSqB5oZmiTnf+3bbG+sfHrfu8R87yvN9Pw4mew09fIuQRDSuj8z
+      l6FSPthMgNXVdWbnZgiCkHang+/55KYzVMqVfc/qyyZQfGCcVHmFkdwsybhLKhmn1mhBfOCJ
+      Z3SaNQLXobC+xXRmgloH5ocHiKVS1KsHe3ANLnEnYH2rSD4zSaUdMT86hJdI0Kgd7Mlqog53
+      7myQn50nQYdSM2R+fBg3lqBRP9jMoYkcQxMR+UwTgha7jYD5iREcL0azcbBQPc9lefkW2dkF
+      kk6X3VqH+alRjBOj1axjDOz3vWZsOMdwbRVnMstAzLBTaTGXGycyHu1W40AzASayM6RiLvP5
+      LFvlJvPTE4ShR6e9/5l6EyxW0yfBYjUFIFZTAHKkRGFAo9XGmIh6o/nFyxhDFHVpNNsAVH/l
+      PZ+JQorFIq1mk07w6N0kdJ5FOVIqq1f5wcVr/Mnri/zVP7/Bn/7R61xbLvCtb5zg1vJthscm
+      +e///A9ee+0l3n3nLosXzvPhpV/w0oULTIykqUcJLr31Fm7MYSwWYzNyOPfMc1Q2l/CHc4wk
+      XWqNNr5psVM3ehMsR8ve7cv8/f/c4MzJDIWdPdJeyLdOZfnkbplE7gSllVt0O3W+/9sv8dO3
+      N2nVN4j5HuNJhypJXvz11/jljU1+a3GeW+++QcEfobC2xUSyy0e3t8ilDc9ceIX3f3GVmNfW
+      JpAcLV4syYuLT7O51yU7NszUyCDXlreYmc4ync0wNjbKaMqnsNdgOpdlfGyUoaEhLrx6getL
+      m0wNxBlp3uGHFy9SN2ly2SmGB13W1nYZGx9javYUZ06eJB1vs1LY0yuAHHHGEBmD67oPXXTv
+      KfvwTnBrS1epOuN88+Q0YIgig+O6Dz4ZjqIIx3E//YzA8PYbP6IUJBSA2O1/AdQ4vjRQYxkd
+      AAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 8' width='183'>
+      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
+      cdvSWQAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 9' width='192'>
+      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
+      Ei8W+H/bLsXGwj7dqQAAAABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
